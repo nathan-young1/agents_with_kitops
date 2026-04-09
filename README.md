@@ -10,6 +10,7 @@ The goal of this repo is **reproducibility**: if you follow both the blog and no
 
 ```text
 .
+├── pdf                     # The PDF agent skill
 ├── .gitignore
 ├── README.md
 ├── main.ipynb              # Commands & Examples shown on the blog
